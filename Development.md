@@ -1,6 +1,6 @@
 ## **Use of Git and GitLab:**
 
-Throughout the project our use of Git and Gitlab has been extensive and thorough. We have taken use of many features on Gitlab like milestones, labels, the issue board and pipelines to structure both the project and how we work. Before starting development we created a Google Drive-document containing rules and naming conventions to be used throughout the project. This made us work in a more structured way as we could consult the document whenever we needed to and ultimately led to a better product than we would have been able to achieve without agreeing to some common ground rules before starting development.
+Throughout the project our use of Git and GitLab has been extensive and thorough. We have taken use of many features on Gitlab like milestones, labels, the issue board and pipelines to structure both the project and how we work. Before starting development we created a Google Drive-document containing rules and naming conventions to be used throughout the project. This made us work in a more structured way as we could consult the document whenever we needed to and ultimately led to a better product than we would have been able to achieve without agreeing to some common ground rules before starting development.
 
 **Milestones -** We have used milestones throughout the project to connect every issue to a clear overarching goal. We created the following milestones throughout the project:
 
@@ -31,3 +31,5 @@ Our group had two weekly work sessions: Wednesday and Friday. Sessions on Wednes
 Our long physical work sessions allowed us to pair-program almost constantly, which increased the total efficiency and effectiveness of the group considerably. We started all our meetings with a scrum-like "Daily meeting" where we discussed what we had done since last meeting, what needed to be done during the meeting, and asked for help if we had run into problems. We also discussed possible architectural and feature changes that needed to be made. Outside of meetings we communicated extensively through our Facebook Messenger-group and over phone. 
 
 Communication was one of our groups strengths, and the long physical meetings helped facilitate this.
+
+NP: Procject was originally made using GitLab instead of GitHub
