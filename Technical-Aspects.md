@@ -153,4 +153,4 @@ For state management in this project we are using TanStack Query as mentioned ab
 
 ### Testing
 
-We have used cypress for end to end tests. Generall unittesting is done with Vitest. You can read more about testing [here](https://gitlab.stud.idi.ntnu.no/it2810-h23/Team-29/prosjekt-2/-/wikis/Testing).
+We have used cypress for end to end tests. Generall unittesting is done with Vitest. You can read more about testing [here](https://github.com/Jensern1/Movi.com/wiki/Testing).
